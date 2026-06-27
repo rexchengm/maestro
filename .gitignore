@@ -1,0 +1,22 @@
+# --- 运行时 / 个人数据（整体忽略，app 启动会自动重建）---
+# 含 API Key(ai.json)、对话记录(conversations.db)、白名单人设(autoreply.json)、
+# 浏览器登录态(browser_profile)、流程/模板/截图等，绝不能进仓库
+backend/data/
+
+# --- 依赖 / 构建产物 ---
+backend/.venv/
+backend/.mcp-venv/
+frontend/node_modules/
+frontend/dist/
+
+# Python 字节码（全局，覆盖 backend/ 和 flows/）
+__pycache__/
+*.pyc
+
+# --- 工具/编辑器临时文件 ---
+.playwright-mcp/
+.DS_Store
+*.log
+
+# 测试快照残留
+addmenu.md

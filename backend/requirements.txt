@@ -1,0 +1,18 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+numpy==2.1.3
+opencv-python-headless==4.10.0.84
+Pillow==11.0.0
+pyobjc-core>=10.3
+pyobjc-framework-Cocoa>=10.3
+pyobjc-framework-Quartz>=10.3
+pyobjc-framework-Vision>=10.3
+pyobjc-framework-ApplicationServices>=10.3
+pynput==1.7.7
+python-multipart==0.0.20
+httpx==0.28.1
+websockets>=13.0
+# 千问 AI 走 DashScope 的 OpenAI 兼容接口，只用 httpx，无需额外 SDK
+mcp>=1.2          # MCP 服务器（backend/mcp_server.py），供外部平台对接
+playwright>=1.40
